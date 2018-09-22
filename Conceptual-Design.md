@@ -75,6 +75,18 @@
 
 The best concept selected is Concept 3.
 
+## Subsystems list:
+
+
+Object placement(Material alignment): Displaying on screen or by indicating  with LED whether the object is alligned in proper position or not.
+
+
+Making designs: This involves system and user interaction. System allows user to make choose of pattern and colours.
+
+
+Refillment of sources(ink,marker,crayon): As the sources ends the machine will alerts the user and have  the function of refilling that it by self.
+
+
 
 
 
