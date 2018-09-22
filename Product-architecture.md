@@ -60,6 +60,21 @@ DESIGN IDEA 4
 |Use of standard parts	                            |  7|
 |Cost	                              |7|
 
+# PUGH Chart:
+
+|Objectives|Design idea 1| Design idea 2|	Design idea 3|	Design idea 4|
+|-----|------|-----|------|-------|
+|Safety	     |         +|	            +	|          ++	   |    Datum|
+|Ease of use	      |   +	       |     _	      |     +	   |    Datum|
+|Portability	      |     +	       |    +	  |         +	 |      Datum|
+|Use of standard parts	       |  _	       |    _	     |     ++	 |      Datum|
+|Cost	    |     _	     |     ++	      |     _	    |   Datum|
+|+score	     |   28	      |    29	       |        42	    |      ---|
+|-score	      |   7	       |   13	        |       7	     |      ---|
+|Total	       | 21	        |  16	         |     35	      |     ---|
+
+
+
 
 
 
