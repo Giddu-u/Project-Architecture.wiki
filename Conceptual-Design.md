@@ -12,7 +12,7 @@
 
 3.	 Machine works on programmed circuit
 
-![](http://www.creativitybuzz.org/wp-content/uploads/2018/03/Screenshot_20180310-110617.png)
+
 
 ## DESIGN IDEA 2
 
@@ -22,7 +22,6 @@
 
 3.	When user starts rotating the wheel, marker goes on to make patterns.
 
-![](https://ksr-ugc.imgix.net/assets/012/437/915/6718d405a7ca76d6e494b9e2cda77000_original.jpg?crop=faces&w=1552&h=873&fit=crop&v=1463761177&auto=format&q=92&s=059e8cc2f1129420b99b734f3ad0944c)
 
 ## DESIGN IDEA 3
 
@@ -32,7 +31,6 @@
 
 3.	Object rotates, marker makes vertical designs.
 
-![](http://img.dxcdn.com/productimages/sku_916508426_4.jpg)
 
 ## DESIGN IDEA 4
 
@@ -42,7 +40,7 @@
 
 3.	Prints o the object is made using high temperature.
 
-![](https://i.ytimg.com/vi/XiZrzU41pGY/maxresdefault.jpg)
+
 
 ## Below are identified and prioritised objectives:
 1.	Safety
