@@ -6,7 +6,7 @@
 
 ## DESIGN IDEA 1
 
-![](![screenshot_20180905_222112](https://user-images.githubusercontent.com/42540178/46124504-3d7c8180-c242-11e8-910a-9364a0268d92.jpg))
+![](![screenshot_20180905_222112](https://user-images.githubusercontent.com/42540178/46124810-b03a2c80-c243-11e8-899f-995b51e46ec1.jpg))
 
 1.	Handwriting machine
 
